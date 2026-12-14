@@ -1,0 +1,14 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+.next/
+node_modules/
+.env*.local
+*.tsbuildinfo
+.vercel
+.env*
+.DS_Store
+robinhood-autopilot-logs/
+package-lock.json
+
+# Personal LinkedIn / marketing prep — not part of the product; screenshots can contain PII
+Linkedin Post1 Assets/
+linkedin-assets/
